@@ -1,0 +1,5 @@
+{
+  "drone_loop": { "sounds": [ { "name": "dronmod:drone_loop", "stream": false } ] },
+  "static_loop": { "sounds": [ { "name": "dronmod:static_loop", "stream": false } ] },
+  "drone_charge": { "sounds": [ { "name": "dronmod:drone_charge", "stream": false } ] }
+}

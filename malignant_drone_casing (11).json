@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "CBC",
+    "SCS"
+  ],
+  "key": {
+    "S": {
+      "item": "dronmod:drone_scrap"
+    },
+    "C": {
+      "item": "dronmod:drone_core"
+    },
+    "B": {
+      "item": "dronmod:drone_brain"
+    }
+  },
+  "result": {
+    "id": "dronmod:malignant_drone_casing",
+    "count": 1
+  }
+}

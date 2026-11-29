@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "dronmod:block/malignant_drone_casing"
+    }
+  }
+}
